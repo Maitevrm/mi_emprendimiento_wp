@@ -24,7 +24,7 @@
 
 ## 2. Evidencia de Desarrollo Local vs. Producción
 
-El sitio fue diseñado y estructurado inicialmente en un entorno local utilizando **LocalWP** (`http://respaldo.local`) y posteriormente migrado e implementado en servidor en vivo sobre **InfinityFree** con certificado SSL activo (`https://maitevrm.infinityfree.me/`).
+El sitio fue diseñado y estructurado inicialmente en un entorno local utilizando **LocalWP** (`http://respaldo.local`) y posteriormente migrado e implementado en servidor en vivo sobre **InfinityFree** (`https://maitevrm.infinityfree.me/`).
 
 ### Vista en Entorno Local (`Local.png`)
 ![Entorno Local Construcciones Maibru](Local.png)
@@ -36,7 +36,9 @@ El sitio fue diseñado y estructurado inicialmente en un entorno local utilizand
 
 ## 3. Comparativa de Diseño: Prototipo Stitch vs. Implementación WordPress
 
-Se tomó como base el prototipo visual diseñado en **Google Stitch** para trasladar la jerarquía visual, paleta cromática, tipografía y distribución de bloques al editor de bloques de WordPress (Gutenberg), manteniendo coherencia estética y responsividad en dispositivos móviles y escritorio.
+Se tomó como referencia el prototipo diseñado en **Google Stitch** para conservar la **estructura general, la jerarquía de contenidos y la distribución de los bloques** dentro del editor de WordPress, asegurando una navegación clara y responsiva tanto en móviles como en escritorio.
+
+Durante la implementación se decidió **no replicar exactamente la paleta cromática ni la tipografía original del prototipo**, adaptándolas a una combinación visual propia de **Construcciones Maibru** que mejora el contraste, la legibilidad en pantalla y la coherencia con la identidad visual del rubro de instalación de ventanas y construcción.
 
 ![Comparativa Stitch vs WordPress](Comparativa-stitch.png)
 
@@ -44,29 +46,23 @@ Se tomó como base el prototipo visual diseñado en **Google Stitch** para trasl
 
 ## 4. Auditoría de Rendimiento y Calidad (Google Lighthouse / PageSpeed Insights)
 
-Se realizó la auditoría técnica en **vista Móvil** sobre la URL de producción (`https://maitevrm.infinityfree.me/`) el **14 de diciembre de 2026**, obteniendo las cuatro métricas principales en rango óptimo (verde):
-
-| Métrica Lighthouse (Móvil) | Puntaje Obtenido | Estado |
-| :--- | :---: | :---: |
-| **Rendimiento (Performance)** | **99 / 100** | Óptimo (Verde) |
-| **Accesibilidad (Accessibility)** | **100 / 100** | Óptimo (Verde) |
-| **Prácticas Recomendadas (Best Practices)** | **100 / 100** | Óptimo (Verde) |
-| **SEO** | **92 / 100** | Óptimo (Verde) |
-
-### Optimizaciones Técnicas Aplicadas
-1. **Optimización de Recursos Críticos (LCP):** Conversión y compresión de la imagen principal de portada a formato **WebP** de bajo peso (< 150 KB), reduciendo drásticamente el tiempo de carga inicial en redes móviles.
-2. **Caché de Página Estática:** Implementación y configuración de **WP Super Cache** para servir versiones HTML estáticas y compensar la latencia del servidor gratuito.
-3. **Minificación y Optimización de Entrega:** Compresión de archivos HTML, CSS y JavaScript mediante **Autoptimize** para evitar bloqueos de renderizado.
-4. **Corrección de Rutas y Contenido Mixto:** Verificación de enlaces internos y medios bajo protocolo seguro `HTTPS`.
+Se realizó la auditoría técnica en **vista Móvil** sobre la URL de producción (`https://maitevrm.infinityfree.me/`) el **14 de diciembre de 2026**.
 
 ### Captura Oficial del Reporte (`lighthouse-final.png`)
 ![Reporte Lighthouse Final Móvil](lighthouse-final.png)
 
 ---
 
-## 5. Documentación Complementaria del Repositorio
+---
 
-* [Registro de Decisiones Técnicas (`Decisiones.md`)](Decisiones.md)
-* [Plan de Continuidad y Mantenimiento (`plan-de-continuidad.md`)](plan-de-continuidad.md)
-* [Auditoría Inicial Lighthouse (`lighthouse.md`)](lighthouse.md)
-* [Historial de Prompts Utilizados (`prompts/`)](prompts/)
+## 5. Reflexión Final sobre el Proceso de Desarrollo
+
+El desarrollo y despliegue del sitio web corporativo para **Construcciones Maibru** representó una experiencia práctica completa sobre los desafíos reales de publicar y mantener un proyecto WordPress en producción.
+
+El principal obstáculo técnico surgió al intentar visualizar las actualizaciones recientes del sitio en el servidor en vivo: debido a problemas persistentes de caché y configuración en el alojamiento inicial, los cambios realizados no se reflejaban al navegar, obligando inicialmente a forzar la recarga mediante el parámetro `?nocache` en la URL. Con la orientación de la profesora, se diagnosticó que la solución más limpia y estable era **eliminar la instalación inicial en el servidor y crear un sitio nuevo desde cero**.
+
+A partir de ese punto, se estableció un flujo de trabajo ordenado basado en copias de seguridad: se generó un respaldo completo del proyecto en entorno local (**LocalWP**, `http://respaldo.local`) y, cada vez que se realizaban ajustes de diseño o contenido en local, el sitio se exportaba e importaba nuevamente hacia el servidor de producción en **InfinityFree** (`https://maitevrm.infinityfree.me/`). Este proceso reforzó la importancia de trabajar siempre con respaldos verificados y de mantener separados el entorno de pruebas del entorno público.
+
+Finalmente, en la etapa de optimización y diseño, se conservó la estructura base del prototipo creado en **Google Stitch** adaptando colores y tipografía a la identidad del rubro de instalación de ventanas, y se aplicaron mejoras de rendimiento —conversión de la imagen principal a **WebP**, activación de **WP Super Cache** y optimización con **Autoptimize**— que permitieron alcanzar un puntaje de **99/100 en rendimiento móvil** en Google PageSpeed Insights.
+
+
