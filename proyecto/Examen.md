@@ -57,15 +57,13 @@ Se realizó la auditoría técnica en **vista Móvil** sobre la URL de producci�
 
 ---
 
+---
+
 ## 5. Reflexión Final
 
-Crear y publicar el sitio web de **Construcciones Maibru** fue una experiencia muy práctica para entender cómo funciona realmente pasar un proyecto de WordPress a producción.
+Hacer y subir el sitio web de **Construcciones Maibru** me sirvió mucho para entender cómo funciona trabajar entre el sitio local y el sitio en vivo.
 
-Uno de los momentos más desafiantes fue cuando empecé a notar que los cambios que hacía no se veían actualizados en el sitio en vivo. Al principio tuve que usar el parámetro `?nocache` en la URL para poder revisar las modificaciones, pero finalmente, con la ayuda de la profesora, vimos que lo mejor era eliminar esa primera instalación y crear un sitio nuevo desde cero. 
+En esta entrega tuve un problema con mi página donde no podía ver las actualizaciones que iba haciendo, así que al principio tuve que agregar `?nocache` en el enlace para poder revisar los cambios. Al final lo solucioné con la ayuda de la profesora, donde tuve que eliminar mi primer sitio y crear otro nuevo. Como yo había guardado un respaldo en local (`http://respaldo.local`), lo exporté y lo importé en **InfinityFree** (`https://maitevrm.infinityfree.me/`). Así tuve que seguir trabajando: editaba todo en el respaldo local, lo exportaba y después lo importaba en producción.
 
-Para no perder mi avance, guardé un respaldo completo en local (**LocalWP**, `http://respaldo.local`) y lo importé en **InfinityFree** (`https://maitevrm.infinityfree.me/`). A partir de ahí, adopté esa rutina de trabajo: editaba y probaba todo con calma en mi respaldo local, y luego lo exportaba e importaba en producción. Esto me enseñó lo importante que es tener siempre una copia de seguridad a mano antes de hacer cambios grandes.
-
-En cuanto al diseño, mantuve la estructura base del prototipo que armé en **Google Stitch**, pero decidí cambiar los colores y la tipografía para darle una identidad más propia al rubro de instalación de ventanas y que se leyera mejor. Por último, revisar el rendimiento en PageSpeed Insights me ayudó a darme cuenta de cuánto pesaba la imagen principal; al pasarla a formato **WebP** y configurar los plugins de caché (**WP Super Cache** y **Autoptimize**), logré subir el puntaje móvil hasta **99/100**, dejando la página rápida y lista para usarse.
-Finalmente, en la etapa de optimización y diseño, se conservó la estructura base del prototipo creado en **Google Stitch** adaptando colores y tipografía a la identidad del rubro de instalación de ventanas, y se aplicaron mejoras de rendimiento —conversión de la imagen principal a **WebP**, activación de **WP Super Cache** y optimización con **Autoptimize**— que permitieron alcanzar un puntaje de **99/100 en rendimiento móvil** en Google PageSpeed Insights.
-
+También me sirvió mucho comparar mi diseño con el prototipo de **Google Stitch**, ya que seguí su misma estructura pero cambié los colores y la tipografía para adaptarlos a mi proyecto de instalación de ventanas. Por último, al revisar el rendimiento en PageSpeed Insights vi que la imagen principal era muy pesada, así que al pasarla a formato **WebP** y activar los plugins de caché logré que el sitio cargara rápido y subiera a **99/100** en móvil.
 
