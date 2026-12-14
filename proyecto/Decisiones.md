@@ -3,6 +3,21 @@
 **Emprendimiento:** Construcciones Maibru SpA
 **Fecha:** 4 de noviembre de 2026 · **Última corrección:** 4 de noviembre de 2026
 
+---
+
+## Mi tema (destacado)
+
+- **Camino elegido:** Camino 1 — Tema de WordPress
+- **Tema seleccionado:** Twenty Twenty-Four
+- **Enlace oficial:** https://wordpress.org/themes/twentytwentyfour/
+- **Versión y licencia:** Versión 1.3 (probado hasta WordPress 6.7+), 100 % gratuito (repositorio oficial de WordPress, sin constructores visuales ni extensiones de pago).
+- **Soporte funcional:** Soporta página de inicio estática, bloques nativos de Gutenberg, galería de imágenes con ampliación (lightbox) y diseño responsivo para mostrar obras y servicios.
+
+### Justificación del tema
+Mantuve **Twenty Twenty-Four** (el tema oficial que venía instalado por defecto en WordPress) porque comprobé que cumple directamente con lo que necesita **Construcciones Maibru** y mi prototipo de Stitch: permite crear una página de inicio estática, organizar secciones de servicios y llamados a la acción con bloques nativos y mostrar una galería de obras sin necesidad de instalar constructores visuales pesados, manteniendo el sitio rápido y legible.
+
+---
+
 ## 1. Plugins (10 pts)
 
 Al menos **5 plugins**, cada uno vale 2 pts. **SEO** y **contacto** son obligatorios; los otros 3 los eliges según lo que necesita tu sitio (parte de `docs/03-funcionalidades.md`). Guía: `guia-investigar-plugins.md`.
