@@ -55,14 +55,17 @@ Se realizó la auditoría técnica en **vista Móvil** sobre la URL de producci�
 
 ---
 
-## 5. Reflexión Final sobre el Proceso de Desarrollo
+---
 
-El desarrollo y despliegue del sitio web corporativo para **Construcciones Maibru** representó una experiencia práctica completa sobre los desafíos reales de publicar y mantener un proyecto WordPress en producción.
+## 5. Reflexión Final
 
-El principal obstáculo técnico surgió al intentar visualizar las actualizaciones recientes del sitio en el servidor en vivo: debido a problemas persistentes de caché y configuración en el alojamiento inicial, los cambios realizados no se reflejaban al navegar, obligando inicialmente a forzar la recarga mediante el parámetro `?nocache` en la URL. Con la orientación de la profesora, se diagnosticó que la solución más limpia y estable era **eliminar la instalación inicial en el servidor y crear un sitio nuevo desde cero**.
+Crear y publicar el sitio web de **Construcciones Maibru** fue una experiencia muy práctica para entender cómo funciona realmente pasar un proyecto de WordPress a producción.
 
-A partir de ese punto, se estableció un flujo de trabajo ordenado basado en copias de seguridad: se generó un respaldo completo del proyecto en entorno local (**LocalWP**, `http://respaldo.local`) y, cada vez que se realizaban ajustes de diseño o contenido en local, el sitio se exportaba e importaba nuevamente hacia el servidor de producción en **InfinityFree** (`https://maitevrm.infinityfree.me/`). Este proceso reforzó la importancia de trabajar siempre con respaldos verificados y de mantener separados el entorno de pruebas del entorno público.
+Uno de los momentos más desafiantes fue cuando empecé a notar que los cambios que hacía no se veían actualizados en el sitio en vivo. Al principio tuve que usar el parámetro `?nocache` en la URL para poder revisar las modificaciones, pero finalmente, con la ayuda de la profesora, vimos que lo mejor era eliminar esa primera instalación y crear un sitio nuevo desde cero. 
 
+Para no perder mi avance, guardé un respaldo completo en local (**LocalWP**, `http://respaldo.local`) y lo importé en **InfinityFree** (`https://maitevrm.infinityfree.me/`). A partir de ahí, adopté esa rutina de trabajo: editaba y probaba todo con calma en mi respaldo local, y luego lo exportaba e importaba en producción. Esto me enseñó lo importante que es tener siempre una copia de seguridad a mano antes de hacer cambios grandes.
+
+En cuanto al diseño, mantuve la estructura base del prototipo que armé en **Google Stitch**, pero decidí cambiar los colores y la tipografía para darle una identidad más propia al rubro de instalación de ventanas y que se leyera mejor. Por último, revisar el rendimiento en PageSpeed Insights me ayudó a darme cuenta de cuánto pesaba la imagen principal; al pasarla a formato **WebP** y configurar los plugins de caché (**WP Super Cache** y **Autoptimize**), logré subir el puntaje móvil hasta **99/100**, dejando la página rápida y lista para usarse.
 Finalmente, en la etapa de optimización y diseño, se conservó la estructura base del prototipo creado en **Google Stitch** adaptando colores y tipografía a la identidad del rubro de instalación de ventanas, y se aplicaron mejoras de rendimiento —conversión de la imagen principal a **WebP**, activación de **WP Super Cache** y optimización con **Autoptimize**— que permitieron alcanzar un puntaje de **99/100 en rendimiento móvil** en Google PageSpeed Insights.
 
 
