@@ -21,6 +21,10 @@ Se realizó una medición inicial en móvil y ordenador y luego se aplicaron opt
 1. **Optimización de imágenes a WebP:** Se convirtieron las imagens a formato **WebP** ligero y se verificó el texto alternativo (`alt`) de las imágenes, logrando que el rendimiento en ordenador subiera de 87 a 99 puntos y en móvil de 96 a 99.
 2. **Activación de caché con WP Super Cache:** Se instaló y configuró el plugin **WP Super Cache** en para servir copias estáticas rápidas y reducir el tiempo de respuesta del servidor en InfinityFree.
 
-## 3. Evidencia del resultado final (`lighthouse-final.png`)
+## 3. Evidencia del resultado final (15 de diciembre de 2026)
 
-![Reporte Lighthouse Final](lighthouse-final.png)
+### Resultado en Móvil
+![Reporte Lighthouse Final en Móvil](img/Lighthouse-movil.png)
+
+### Resultado en Ordenador
+![Reporte Lighthouse Final en Ordenador](img/Lighthouse-ordenador.png)
