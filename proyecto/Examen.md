@@ -52,15 +52,14 @@ Hice la medición en **modo Móvil** sobre mi enlace en producción (`https://ma
 
 ---
 
-## 5. Reflexión Final
-
-Hacer y subir el sitio web de **Construcciones Maibru** me sirvió mucho para entender cómo funciona trabajar entre el sitio local y el sitio en vivo.
-
-En esta entrega tuve un problema con mi página donde no podía ver las actualizaciones que iba haciendo, así que al principio tuve que agregar /nocache en el enlace para poder revisar los cambios. Al final lo solucioné con la ayuda de la profesora, donde tuve que eliminar mi primer sitio y crear otro nuevo. Como yo había guardado un respaldo en local (`http://respaldo.local`), lo exporté y lo importé en **InfinityFree** (https://maitevrm.infinityfree.me/). Así tuve que seguir trabajando: editaba todo en el respaldo local, lo exportaba y después lo importaba en producción.
-
-También me sirvió mucho comparar mi diseño con el prototipo de **Google Stitch**, ya que seguí su misma estructura pero cambié los colores y la tipografía para adaptarlos a mi proyecto de instalación de ventanas. Por último, al revisar el rendimiento en PageSpeed Insights vi que la imagen principal era muy pesada, así que comprimi todas las imagenes y active los plugins de caché logré que el sitio cargara rápido y subiera a **99/100** en móvil.
-
 ---
 
+## 5. Reflexión Final
 
+Lo que más me costó durante esta entrega fue lograr que el sitio en producción mostrara las actualizaciones que iba haciendo, ya que el servidor guardaba la versión antigua y tenía que estar agregando /nocache en el enlace para poder revisar los cambios. Al final lo resolví con la ayuda de la profesora: tuve que eliminar mi primer sitio en InfinityFree y crear uno nuevo desde cero. Como ya había guardado un respaldo completo en local (`http://respaldo.local`), lo exporté y lo importé en el sitio nuevo, y desde ese momento seguí trabajando editando todo en local para luego exportarlo e importarlo en producción.
 
+En cambio, lo que más me gustó construir fue la página de inicio y el diseño general de **Construcciones Maibru**, tomando la estructura del prototipo que armé en **Google Stitch** pero cambiando los colores y la tipografía para darle identidad propia al rubro de instalación de ventanas y terminaciones, además de dejar funcionando el formulario de contacto para que los clientes puedan pedir presupuestos de verdad.
+
+En este proceso, la IA me ayudó bastante para ordenar ideas, redactar textos de las secciones, estructurar la documentación en Markdown y guiarme para pasar las imagenes a **WebP** y configurar **WP Super Cache** para mejorar el puntaje de Lighthouse hasta **99/100** en móvil. Sin embargo, también me estorbó cuando me daba respuestas demasiado largas o técnicas que no coincidían bien con las opciones gratuitas de InfinityFree o con la forma en que estaba manejando mi respaldo. Por eso siento que entiendo bien cómo armar las páginas y bloques en WordPress con el tema **Twenty Twenty-Five**, cómo configurar formularios en **Forminator**, cómo respaldar en **LocalWP**, migrar con **All-in-One WP Migration** y subir todo a GitHub, mientras que la parte donde me apoyé más en la IA sin dominarla por completo fue en los ajustes técnicos de caché de **WP Super Cache**.
+
+Si empezara este proyecto hoy desde cero, tendría mucho más orden desde el principio con los respaldos y los nombres de los archivos antes de subir nada, optimizaría todas las imágenes a **WebP** antes de cargarlas en WordPress e iría escribiendo mensajes claros en cada commit de GitHub desde el primer día. De todas formas, sí me gustaría continuar con este sitio porque corresponde a un proyecto real (**Construcciones Maibru SpA**), y en una etapa 2 me gustaría contratar un dominio propio (`.cl`), sumar más fotos reales de obras terminadas, agregar una sección o formulario más detallado para cotizar ventanas según medidas y tipo de vidrio (PVC, aluminio o termopanel) y conectar el contacto directo con WhatsApp Business para responder más rápido a los clientes.
