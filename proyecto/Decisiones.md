@@ -1,20 +1,20 @@
 # Decisiones de mi sitio
 
-**Emprendimiento:** Construcciones Maibru SpA
-**Fecha:** 4 de noviembre de 2026 · **Última corrección:** 4 de noviembre de 2026
+**Emprendimiento:** Construcciones Maibru SpA · **Fecha:** 4 de noviembre de 2026 · **Última corrección:** 15 de diciembre de 2026
 
 ---
 
 ## Mi tema (destacado)
 
-- **Camino elegido:** Camino 1 — Tema de WordPress
-- **Tema seleccionado:** Twenty Twenty-Four
-- **Enlace oficial:** https://wordpress.org/themes/twentytwentyfour/
-- **Versión y licencia:** Versión 1.3 (probado hasta WordPress 6.7+), 100 % gratuito (repositorio oficial de WordPress, sin constructores visuales ni extensiones de pago).
-- **Soporte funcional:** Soporta página de inicio estática, bloques nativos de Gutenberg, galería de imágenes con ampliación (lightbox) y diseño responsivo para mostrar obras y servicios.
+* **Camino elegido:** Camino 1 — Tema de WordPress
+* **Tema seleccionado:** Twenty Twenty-Five
+* **Enlace oficial:** https://wordpress.org/themes/twentytwentyfive/
+* **Versión y licencia:** Tema oficial incluido por defecto en WordPress (100 % gratuito, repositorio oficial de WordPress, sin constructores visuales ni extensiones de pago).
+* **Soporte funcional:** Soporta página de inicio estática, bloques nativos de Gutenberg, galería de imágenes con ampliación (lightbox) y diseño responsivo para mostrar obras y servicios.
 
 ### Justificación del tema
-Mantuve **Twenty Twenty-Four** (el tema oficial que venía instalado por defecto en WordPress) porque comprobé que cumple directamente con lo que necesita **Construcciones Maibru** y mi prototipo de Stitch: permite crear una página de inicio estática, organizar secciones de servicios y llamados a la acción con bloques nativos y mostrar una galería de obras sin necesidad de instalar constructores visuales pesados, manteniendo el sitio rápido y legible.
+
+Mantuve **Twenty Twenty-Five** (el tema oficial que venía instalado por defecto en WordPress) porque comprobé que cumple directamente con lo que necesita **Construcciones Maibru** y mi prototipo de Stitch: permite crear una página de inicio estática, organizar secciones de servicios y llamados a la acción con bloques nativos y mostrar una galería de obras sin necesidad de instalar constructores visuales pesados, manteniendo el sitio rápido y legible.
 
 ---
 
