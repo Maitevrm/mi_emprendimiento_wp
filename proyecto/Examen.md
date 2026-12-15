@@ -31,7 +31,7 @@ Primero armé todo el diseño y el contenido en mi computador usando **LocalWP**
 ![Entorno Local Construcciones Maibru](img/Local.png)
 
 ### Cómo se ve en Producción 
-![Entorno Producción Construcciones Maibru](img/Producción.png)
+![Entorno Producción Construcciones Maibru](img/Produccion.png)
 
 ---
 
