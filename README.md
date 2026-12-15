@@ -89,6 +89,8 @@ El objetivo de este proyecto es que puedas **respaldar tu sitio y reinstalarlo e
 | Forminator | Creación y gestión del formulario de contacto del sitio | Gratis | 1.58.6 |
 | All-in-One WP Migration | Exportar, respaldar y migrar el sitio entre Local WP y producción | Gratis | 7.113 |
 | WP Mail SMTP | Envío autenticado de correos mediante SMTP de Gmail para superar el bloqueo del hosting gratuito | Gratis | 4.10.5 |
+| WP Super Cache | Caché de página estática para acelerar la carga en móvil y escritorio | Gratis | Activo |
+
 ## Páginas y entradas
 
 - **Páginas:** Inicio, Sobre nosotros, Blog y Contacto
@@ -102,6 +104,7 @@ Mi plan y mi plan B están en [`decisiones.md`](proyecto/decisiones.md). Inicial
 
 - **Plan de continuidad (etapa 2 de mi web):** [`plan-de-continuidad.md`](proyecto/plan-de-continuidad.md)
 - **Análisis de rendimiento con Lighthouse:** [`lighthouse.md`](proyecto/lighthouse.md)
+- * **Informe del Examen Final:** [proyecto/Examen.md](proyecto/Examen.md)
 
 ## Uso de IA
 
