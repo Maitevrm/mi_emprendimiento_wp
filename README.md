@@ -1,8 +1,6 @@
 # Construcciones Maibru SpA · Sitio WordPress
 
-> **Este README es tuyo.** Complétalo mientras construyes tu sitio y borra las instrucciones entre paréntesis. Las instrucciones del proyecto están en [`indicaciones/README.md`](indicaciones/README.md).
-
-- **Sitio en producción:** https://maitevrm.infinityfree.me/?nocache
+- **Sitio en producción:** https://maitevrm.infinityfree.me/
 - **Prototipo en Stitch:** https://stitch.google.com/projects/8740694174411328170
 - **Repo del Parcial 02:** https://github.com/Maitevrm/mi-emprendimiento.git
 - **Autor/a:** Maite Ramirez - Sección: 001D
@@ -93,7 +91,7 @@ El objetivo de este proyecto es que puedas **respaldar tu sitio y reinstalarlo e
 
 ## Páginas y entradas
 
-- **Páginas:** Inicio, Sobre nosotros, Blog y Contacto
+- **Páginas:** Inicio, Sobre nosotros, Blog, Contacto, política de privacidad y política de cookies.
 - **Entradas del blog:** Cierres de terraza con vidrio templado: Ideas para ganar espacio - Claves para planificar la remodelación de tu casa sin sorpresas en el presupuesto: - PVC, Aluminio o Termopanel:¿Cuál conviene mas para tu casa?
 
 ## Cómo me organicé
