@@ -27,11 +27,11 @@
 
 Primero armé todo el diseño y el contenido en mi computador usando **LocalWP** (`http://respaldo.local`) y después lo subí a internet usando **InfinityFree** (`https://maitevrm.infinityfree.me/`).
 
-### Cómo se ve en Local (`Local.png`)
-![Entorno Local Construcciones Maibru](Local.png)
+### Cómo se ve en Local 
+![Entorno Local Construcciones Maibru](img/Local.png)
 
-### Cómo se ve en Producción (`Producción.png`)
-![Entorno Producción Construcciones Maibru](Producción.png)
+### Cómo se ve en Producción 
+![Entorno Producción Construcciones Maibru](img/Producción.png)
 
 ---
 
@@ -39,16 +39,16 @@ Primero armé todo el diseño y el contenido en mi computador usando **LocalWP**
 
 Para armar el diseño me guié por el prototipo que hice antes en **Google Stitch**. Seguí exactamente su misma estructura y orden de las secciones dentro de WordPress, pero decidí cambiar los colores y la tipografía para adaptarlos mejor a la identidad de **Construcciones Maibru** y al rubro de instalación de ventanas, logrando que se lea más claro y se vea bien tanto en celular como en computador.
 
-![Comparativa Stitch vs WordPress](Comparativa-stitch.png)
+![Comparativa Stitch vs WordPress](img/Comparativa-stitch.png)
 
 ---
 
 ## 4. Prueba de Rendimiento (Google Lighthouse / PageSpeed Insights)
 
-Hice la medición en **modo Móvil** sobre mi enlace en producción (`https://maitevrm.infinityfree.me/`) el **14 de diciembre de 2026**.
+Hice la medición en **modo Móvil** sobre mi enlace en producción (`https://maitevrm.infinityfree.me/`) el **15 de diciembre de 2026**.
 
-### Captura del resultado final (`lighthouse-final.png`)
-![Reporte Lighthouse Final Móvil](lighthouse-final.png)
+### Captura del resultado final 
+![Reporte Lighthouse Final Móvil](img/Lighthouse-movil.png)
 
 ---
 
