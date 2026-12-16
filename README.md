@@ -3,6 +3,7 @@
 - **Sitio en producción:** https://maitevrm.infinityfree.me/
 - **Prototipo en Stitch:** https://stitch.google.com/projects/8740694174411328170
 - **Repo del Parcial 02:** https://github.com/Maitevrm/mi-emprendimiento.git
+- **Respaldo del Sitio:** https://drive.google.com/drive/folders/1IOJNzHCI_5KxNn4tkcYF1FdBZD8OVTA2?usp=sharing
 - **Autor/a:** Maite Ramirez - Sección: 001D
 
 ## Contexto de la web
