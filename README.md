@@ -14,9 +14,6 @@ El sitio muestra los servicios y los trabajos realizados, y permite contactar r�
 
 ## Mi tema
 
-Marca una opción y borra la otra sección de instrucciones.
-
-
 - [ ] **Tema descargado:** `twenty twenty four` · https://wordpress.org/themes/twentytwentyfour/
 
 ---
