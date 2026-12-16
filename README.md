@@ -100,7 +100,7 @@ Mi plan y mi plan B están en [`decisiones.md`](proyecto/decisiones.md). Inicial
 
 - **Plan de continuidad (etapa 2 de mi web):** [`plan-de-continuidad.md`](proyecto/plan-de-continuidad.md)
 - **Análisis de rendimiento con Lighthouse:** [`lighthouse.md`](proyecto/lighthouse.md)
-- * **Informe del Examen Final:** [proyecto/Examen.md](proyecto/Examen.md)
+- **Informe del Examen Final:** [proyecto/Examen.md](proyecto/Examen.md)
 
 ## Uso de IA
 
